@@ -85,18 +85,15 @@
           </div>
           <div class="hero-visual">
             <div class="hero-frame">
-              <picture>
-                <source srcset="img/hero.webp" type="image/webp" />
-                <img
-                  class="hero-photo"
-                  src="img/hero.jpg"
-                  alt="Pablo Esteban Maldonado Garate"
-                  width="640"
-                  height="800"
-                  loading="eager"
-                  decoding="async"
-                />
-              </picture>
+              <img
+                class="hero-photo"
+                src="img/1U4A7610.jpg"
+                alt="Pablo Esteban Maldonado Garate"
+                width="640"
+                height="800"
+                loading="eager"
+                decoding="async"
+              />
               <div class="hero-badge glass">
                 <span class="hero-badge-label">ULPIK</span>
                 <span class="hero-badge-text">Marcas · Educación · Estrategia</span>
@@ -210,18 +207,15 @@
             </p>
           </div>
           <aside class="bento-aside glass-card">
-            <picture>
-              <source srcset="img/portrait.webp" type="image/webp" />
-              <img
-                class="bento-photo"
-                src="img/portrait.jpg"
-                alt=""
-                width="480"
-                height="600"
-                loading="lazy"
-                decoding="async"
-              />
-            </picture>
+            <img
+              class="bento-photo"
+              src="img/1U4A7612.jpg"
+              alt=""
+              width="480"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            />
             <p class="bento-caption">
               Educación y PI como palanca de crecimiento para equipos y marcas.
             </p>
@@ -397,8 +391,9 @@
           img.addEventListener(
             "error",
             function () {
-              if (img.getAttribute("src") !== "img/hero.jpg") {
-                img.src = "img/hero.jpg";
+              var fallback = "img/1U4A7610.jpg";
+              if (img.getAttribute("src") !== fallback) {
+                img.src = fallback;
               }
             },
             { once: true }
